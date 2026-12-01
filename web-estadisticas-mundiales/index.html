@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia de los Mundiales - Partidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>⚽ Historia de los Mundiales</h1>
+        <nav>
+            <a href="index.html" class="activo">Partidos</a>
+            <a href="Estadisticas.html">Estadísticas</a>
+        </nav>
+    </header>
+
+    <main>
+        <p>Bienvenido. Selecciona un año y busca un país para ver su historial de partidos.</p>
+        <hr>
+
+        <div class="filtros">
+            <div>
+                <label for="mundial">Seleccionar Mundial:</label>
+                <select id="mundial">
+                    <!-- Se llena con JS -->
+                </select>
+            </div>
+            <div>
+                <label for="pais">Buscar país:</label>
+                <input type="text" id="pais" list="lista-paises" placeholder="Escribe al menos 3 caracteres...">
+                <datalist id="lista-paises">
+                    <!-- Se llena dinámicamente con JS -->
+                </datalist>
+            </div>
+        </div>
+
+        <hr>
+
+        <h2 id="tituloResultados">Resultados de la búsqueda</h2>
+        <div id="resultados">
+            <p class="mensaje">Selecciona un Mundial y escribe al menos 2 caracteres del país para buscar sus partidos.</p>
+        </div>
+    </main>
+
+    <script src="Java.js"></script>
+</body>
+</html>

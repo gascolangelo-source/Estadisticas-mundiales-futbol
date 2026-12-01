@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadísticas de los Mundiales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📊 Estadísticas de los Mundiales</h1>
+        <nav>
+            <a href="index.html">Partidos</a>
+            <a href="Estadisticas.html" class="activo">Estadísticas</a>
+        </nav>
+    </header>
+
+    <main class="pagina-estadisticas">
+        <p>Analiza los datos históricos o del subconjunto filtrado en la pantalla de Partidos.</p>
+        <hr>
+
+    <div class="filtros">
+        <label for="estadistica">Seleccionar estadística:</label>
+            <select id="estadistica">
+                <option value="campeon">Equipo más campeón</option>
+                <option value="partido_mas_goles_anio">Partido con más goles por Mundial (Filtrar por año)</option>
+                <option value="goleadas">Partidos con goleadas (5+ goles)</option>
+                <option value="partidos">Equipo con más partidos jugados</option>
+                <option value="goles">Equipo con más goles marcados</option>
+            </select>
+
+        <div id="contenedor-anio-goleador" style="display: none; margin-top: 10px;">
+            <label for="anioGoleador">Seleccionar año:</label>
+                <select id="anioGoleador">
+                    <!-- Se llena dinámicamente con JS -->
+                </select>
+        </div>
+    </div>
+
+        <div id="estadistica-con-imagen" class="estadistica-con-imagen">
+            <div id="resultado" class="card-resultado">
+                <p class="mensaje">Seleccione una estadística para ver el resultado.</p>
+            </div>
+            <img
+                class="imagen-copa-mundial"
+                src="2ab34a31-bced-4b06-aebe-ce3c840072eb.png"
+                alt="Copa Mundial de la FIFA"
+            >
+            <img
+                class="imagen-copa-historica"
+                src="6d2a0914-4dbf-4f78-aca1-453eb4d4789f.png"
+                alt="Trofeo histórico de la Copa Mundial"
+            >
+        </div>
+    </main>
+
+    <script src="javaestadisticas.js"></script>
+</body>
+</html>
